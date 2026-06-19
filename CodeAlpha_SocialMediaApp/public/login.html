@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login | CodeAlpha Social</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="index.html">CodeAlpha Social</a>
+    <nav class="nav">
+      <a href="index.html">Feed</a>
+      <a href="people.html">People</a>
+      <a id="profileLink" href="login.html">Profile</a>
+      <a id="authLink" href="login.html">Login</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="auth-grid">
+      <form id="loginForm" class="panel">
+        <h1>Login</h1>
+        <label>Email <input name="email" type="email" required></label>
+        <label>Password <input name="password" type="password" required></label>
+        <button type="submit">Login</button>
+        <p class="hint">Demo password for seeded users: password123</p>
+        <p id="loginMessage" class="message"></p>
+      </form>
+
+      <form id="registerForm" class="panel">
+        <h1>Create profile</h1>
+        <label>Name <input name="name" required></label>
+        <label>Username <input name="username" required></label>
+        <label>Email <input name="email" type="email" required></label>
+        <label>Password <input name="password" type="password" minlength="6" required></label>
+        <label>Bio <textarea name="bio" placeholder="Tell people what you are into"></textarea></label>
+        <button type="submit">Register</button>
+        <p id="registerMessage" class="message"></p>
+      </form>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+  <script src="auth.js"></script>
+</body>
+</html>

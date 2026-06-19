@@ -1,0 +1,16 @@
+{
+  "name": "codealpha-e-commerce",
+  "version": "1.0.0",
+  "description": "Basic e-commerce site with Express, SQLite, HTML, CSS, and JavaScript.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "better-sqlite3": "^11.9.1",
+    "express": "^4.19.2",
+    "express-session": "^1.18.1"
+  }
+}

@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CodeAlpha Social</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="index.html">CodeAlpha Social</a>
+    <nav class="nav">
+      <a href="index.html">Feed</a>
+      <a href="people.html">People</a>
+      <a id="profileLink" href="login.html">Profile</a>
+      <a id="authLink" href="login.html">Login</a>
+    </nav>
+  </header>
+
+  <main class="layout">
+    <section class="feed-column">
+      <form id="postForm" class="composer">
+        <h1>Share an update</h1>
+        <textarea name="body" required placeholder="What's happening?"></textarea>
+        <input name="image" placeholder="Optional image URL">
+        <button type="submit">Post</button>
+        <p id="postMessage" class="message"></p>
+      </form>
+
+      <section id="feed" class="feed" aria-live="polite"></section>
+    </section>
+
+    <aside class="sidebar">
+      <h2>Trending People</h2>
+      <div id="peoplePreview" class="people-list"></div>
+    </aside>
+  </main>
+
+  <script src="app.js"></script>
+  <script src="feed.js"></script>
+</body>
+</html>

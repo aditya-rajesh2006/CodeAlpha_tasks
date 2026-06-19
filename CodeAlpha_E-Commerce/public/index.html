@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CodeAlpha Shop</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="index.html">CodeAlpha Shop</a>
+    <nav class="nav">
+      <a href="index.html">Products</a>
+      <a href="cart.html">Cart <span id="cartCount" class="badge">0</span></a>
+      <a href="orders.html">Orders</a>
+      <a id="authLink" href="login.html">Login</a>
+      <button id="themeToggle" class="theme-toggle" type="button" aria-label="Switch to dark theme">Moon</button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div>
+        <p class="eyebrow">Everyday essentials</p>
+        <h1>Shop practical products for work, home, and travel.</h1>
+      </div>
+      <div class="hero-panel">
+        <span>Secure checkout</span>
+        <strong>SQLite-backed orders</strong>
+      </div>
+    </section>
+
+    <section class="section-head">
+      <h2>Product Listings</h2>
+      <select id="categoryFilter" aria-label="Filter by category">
+        <option value="all">All categories</option>
+      </select>
+    </section>
+
+    <section id="productGrid" class="product-grid" aria-live="polite"></section>
+  </main>
+
+  <script src="app.js"></script>
+  <script src="catalog.js"></script>
+</body>
+</html>
